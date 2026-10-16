@@ -3,7 +3,7 @@
 ### I'm a Cyber Security Engineer 🚀
 
 - 🦜 I'm from Pekanbaru, Riau, Indonesia
-- :octocat: I'm 22 years old
+- :octocat: I'm 24 years old
 - :electron: I studied in Universitas Gadjah Mada
 - ⚔️ I enjoy learning new stuffs
 - 🐟 Fun fact: I find pleasure in caring for ornamental fish
