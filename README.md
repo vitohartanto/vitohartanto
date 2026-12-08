@@ -20,11 +20,29 @@
 ### #daily1%better
 
 ### Github Statistic
+<h2 align="left">📊 GitHub Stats</h2>
+
 <p align="left">
-<a href="https://github.com/vitohartanto">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vitohartanto&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vitohartanto&layout=compact&layout=compact&theme=algolia"/>
-</a>
+  <a href="https://github.com/vitohartanto">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=vitohartanto&show_icons=true&theme=algolia&include_all_commits=true"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitohartanto&layout=compact&theme=algolia"/>
+  </a>
+</p>
+
+<p align="left">
+  <img height="180em" src="https://streak-stats.demolab.com?user=vitohartanto&theme=algolia"/>
+</p>
+
+<h2 align="left">🏆 GitHub Trophies</h2>
+
+<p align="left">
+  <img src="https://github-profile-trophy.vercel.app/?username=vitohartanto&theme=algolia&no-frame=true&column=7&margin-w=10"/>
+</p>
+
+<h2 align="left">📈 Contribution Graph</h2>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vitohartanto&theme=react-dark&hide_border=true"/>
 </p>
 
 ---
